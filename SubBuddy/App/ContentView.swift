@@ -1,10 +1,3 @@
-//
-//  ContentView.swift
-//  SubBuddy
-//
-//  Created by Tako Menteshashvili on 28.10.25.
-//
-
 import SwiftUI
 
 struct ContentView: View {
